@@ -1,0 +1,45 @@
+{
+  "name": "lawdesk-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "db:migrate": "sequelize-cli db:migrate --config src/config/sequelize-cli.config.js --migrations-path src/migrations",
+    "db:migrate:status": "sequelize-cli db:migrate:status --config src/config/sequelize-cli.config.js --migrations-path src/migrations",
+    "db:migrate:undo": "sequelize-cli db:migrate:undo --config src/config/sequelize-cli.config.js --migrations-path src/migrations",
+    "db:migrate:undo:all": "sequelize-cli db:migrate:undo:all --config src/config/sequelize-cli.config.js --migrations-path src/migrations",
+    "db:seed:admin": "sequelize-cli db:seed --seed src/seeders/20261202165000-create-admin.js --config src/config/sequelize-cli.config.js --seeders-path src/seeders",
+    "db:seed:categories": "sequelize-cli db:seed --seed src/seeders/20261202174600-seed-request-categories.js --config src/config/sequelize-cli.config.js --seeders-path src/seeders"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "sequelize-cli": "^6.6.5"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.1"
+    }
+  }
+}

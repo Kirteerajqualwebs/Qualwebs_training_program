@@ -1,0 +1,214 @@
+@use "variables" as *
+
+.login-page
+  display: grid
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr)
+  min-height: 100vh
+  min-height: 100svh
+  color: $text-color
+  font-family: var(--font-manrope), Arial, sans-serif
+
+
+.login-brand-section
+  display: flex
+  flex-direction: column
+  min-width: 0
+  min-height: 100vh
+  min-height: 100svh
+  padding: clamp(24px, 4vw, 54px)
+  color: $background-color
+  background-color: $sidebar-color
+
+
+.login-brand
+  display: flex
+  align-items: center
+  gap: 10px
+  font-family: var(--font-fraunces), Georgia, "Times New Roman", serif
+  font-size: 23px
+  font-weight: 700
+
+
+.login-brand-mark
+  display: grid
+  width: 28px
+  height: 28px
+  place-items: center
+  border-radius: 6px
+  color: $background-color
+  background-color: $primary-color
+  font-family: var(--font-fraunces), Georgia, "Times New Roman", serif
+  font-size: 20px
+  line-height: 1
+
+
+.login-brand-content
+  max-width: 520px
+  margin: auto 0
+  padding: 48px 0
+
+  h1
+    margin-bottom: 14px
+    color: $background-color
+    font-family: var(--font-fraunces), Georgia, "Times New Roman", serif
+    font-size: clamp(34px, 3.2vw, 44px)
+    font-weight: 600
+    line-height: 1.14
+    letter-spacing: -0.035em
+
+
+  p
+    max-width: 440px
+    margin: 0
+    color: #b7c5c9
+    font-size: 15px
+    line-height: 1.55
+
+
+
+.login-brand-footer
+  color: #b7c5c9
+  font-size: 12px
+
+
+.login-form-section
+  display: flex
+  align-items: center
+  justify-content: center
+  min-width: 0
+  padding: 48px clamp(24px, 5vw, 72px)
+  background-color: $background-color
+
+
+.login-form-content
+  width: 100%
+  max-width: 404px
+
+  h2
+    margin-bottom: 5px
+    color: $text-color
+    font-family: var(--font-fraunces), Georgia, "Times New Roman", serif
+    font-size: 30px
+    font-weight: 600
+    letter-spacing: -0.025em
+
+
+  .form-label
+    margin-bottom: 6px
+    color: $text-color
+    font-size: 13px
+    font-weight: 600
+
+
+  .form-control
+    min-height: 43px
+    padding: 9px 12px
+    border-color: $border-color
+    border-radius: $button-radius
+    color: $text-color
+    font-size: 14px
+
+    &:focus
+      border-color: $primary-color
+      box-shadow: 0 0 0 3px rgba($primary-color, 0.12)
+
+
+    &::placeholder
+      color: #87929a
+
+
+
+
+.login-description
+  margin-bottom: 18px
+  color: $muted-color
+  font-size: 13px
+  line-height: 1.5
+
+
+.login-password-input
+  position: relative
+
+  .form-control
+    padding-right: 64px
+
+
+
+.login-password-toggle
+  position: absolute
+  top: 50%
+  right: 12px
+  padding: 4px 0
+  transform: translateY(-50%)
+  border: 0
+  color: $primary-color
+  background: transparent
+  font-size: 12px
+  font-weight: 700
+
+
+.login-submit
+  width: 100%
+  min-height: 43px
+  margin-top: 2px
+  border-color: $primary-color
+  border-radius: $button-radius
+  background-color: $primary-color
+  font-size: 14px
+  font-weight: 700
+
+  &:hover,
+  &:focus-visible,
+  &:active
+    border-color: $primary-color !important
+    background-color: $primary-color !important
+    filter: brightness(0.92)
+
+
+
+@media (max-width: 767.98px)
+  .login-page
+    grid-template-columns: 1fr
+
+
+  .login-brand-section
+    min-height: 270px
+    min-height: 36svh
+    padding: 24px
+
+
+  .login-brand-content
+    margin: auto 0
+    padding: 32px 0
+
+    h1
+      font-size: clamp(30px, 7vw, 38px)
+     
+
+
+
+  .login-brand-footer
+    font-size: 11px
+
+
+  .login-form-section
+    padding: 40px 24px 48px
+
+
+
+@media (max-width: 380px)
+  .login-brand-section
+    min-height: 250px
+    padding: 20px
+
+
+  .login-brand-content h1
+    font-size: 28px
+
+
+  .login-form-section
+    padding-right: 20px
+    padding-left: 20px
+
+
+

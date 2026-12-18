@@ -1,0 +1,385 @@
+.request-details-page
+  min-width: 0
+  font-family: var(--font-manrope), Arial, sans-serif
+
+
+.request-details-content
+  max-width: 100%
+
+
+.request-details-page .request-details-columns
+  display: grid
+  gap: 18px
+  grid-template-columns: minmax(0, 1fr)
+
+
+.request-details-main-column
+  min-width: 0
+
+
+.request-details-discussion-column
+  min-width: 0
+
+
+.request-details-page .request-details-header-actions .btn
+  font-size: 14px
+  padding: 9px 16px
+
+
+.request-details-page .request-details-action-secondary
+  --bs-btn-color: #000
+  --bs-btn-border-color: #d5dee4
+  --bs-btn-hover-color: #000
+  --bs-btn-hover-bg: #f6f8fa
+  --bs-btn-hover-border-color: #d5dee4
+  --bs-btn-active-color: #000
+  --bs-btn-active-bg: #f6f8fa
+  --bs-btn-active-border-color: #d5dee4
+
+
+.request-details-page .btn-primary
+  --bs-btn-bg: #0f5c63
+  --bs-btn-border-color: #0f5c63
+  --bs-btn-hover-bg: #0b4d53
+  --bs-btn-hover-border-color: #0b4d53
+  --bs-btn-active-bg: #0b4d53
+  --bs-btn-active-border-color: #0b4d53
+  --bs-btn-disabled-bg: #0f5c63
+  --bs-btn-disabled-border-color: #0f5c63
+
+
+.request-details-page .btn-outline-primary
+  --bs-btn-color: #0f5c63
+  --bs-btn-border-color: #0f5c63
+  --bs-btn-hover-bg: #0f5c63
+  --bs-btn-hover-border-color: #0f5c63
+  --bs-btn-active-bg: #0f5c63
+  --bs-btn-active-border-color: #0f5c63
+
+
+.request-details-page .btn-success
+  --bs-btn-bg: #1b7a47
+  --bs-btn-border-color: #1b7a47
+  --bs-btn-hover-bg: #16663b
+  --bs-btn-hover-border-color: #16663b
+
+
+.request-details-page .btn-outline-danger
+  --bs-btn-color: #b3261e
+  --bs-btn-border-color: #b3261e
+  --bs-btn-hover-bg: #b3261e
+  --bs-btn-hover-border-color: #b3261e
+
+
+.request-min-w-0
+  min-width: 0
+
+
+.request-details-title
+  color: #16212b
+  font-family: var(--font-fraunces), Georgia, "Times New Roman", serif
+  font-size: clamp(22px, 2.2vw, 24px)
+  font-weight: 600
+  line-height: 1.3
+  overflow-wrap: anywhere
+
+
+.request-details-card
+  border-color: #e2e8ec
+  border-radius: 12px
+  box-shadow: none
+
+  > .card-body
+    padding: 16px !important
+
+  h3.h6
+    font-size: 15px
+
+
+.request-section-header
+  padding: 11px 14px !important
+  background: #fff !important
+
+  h3.h6
+    font-size: 13px
+
+
+.request-summary-card .card-body
+  padding: 18px 22px !important
+
+
+.request-discussion-card
+  display: flex
+  height: clamp(420px, calc(100vh - 238px), 650px)
+  flex-direction: column
+  min-height: 0
+
+
+.request-discussion-header
+  flex: 0 0 auto
+  border-bottom-color: #e2e8ec
+  background: #f6f8fa
+  padding: 14px 18px !important
+
+  h3.h6
+    font-size: 15px
+
+
+.request-live-status
+  display: inline-flex
+  flex: 0 0 auto
+  align-items: center
+  gap: 5px
+  color: #5f6e7a
+  font-size: 10px
+  white-space: nowrap
+
+
+.request-live-status-dot
+  width: 7px
+  height: 7px
+  border-radius: 50%
+  background: #a86400
+
+  &.is-connected
+    background: #1b7a47
+
+
+.request-details-card > .request-discussion-body
+  display: flex
+  min-height: 0
+  flex: 1 1 auto
+  flex-direction: column
+  gap: 12px
+  overflow: hidden
+  padding: 14px 12px 0 !important
+
+
+.request-discussion-messages
+  display: flex
+  min-height: 0
+  flex: 1 1 auto
+  flex-direction: column
+  gap: 8px
+  overflow-y: auto
+
+
+.request-description
+  color: #44515b
+  font-size: 14px
+  line-height: 1.65
+
+
+.request-detail-label
+  color: #5f6e7a
+  font-size: 12px
+  font-weight: 700
+  letter-spacing: 0.04em
+  text-transform: uppercase
+
+
+.request-avatar
+  display: inline-flex
+  width: 32px
+  height: 32px
+  flex: 0 0 32px
+  align-items: center
+  justify-content: center
+  border-radius: 50%
+  background: #e3f1f2
+  color: #0f5c63
+  font-size: 10px
+  font-weight: 700
+
+
+.request-avatar-attorney
+  background: #f1e8fa
+  color: #7a3fb0
+
+
+.request-history-item
+  gap: 8px !important
+  padding-bottom: 12px
+
+  &:last-child
+    padding-bottom: 0
+
+
+.request-history-content
+  min-width: 0
+
+
+.request-history-status
+  color: #16212b
+  font-size: 12px
+  font-weight: 700
+
+.request-history-marker
+  z-index: 1
+  width: 7px
+  height: 7px
+  flex: 0 0 7px
+  margin-top: 5px
+  border-radius: 50%
+  background: #a86400
+
+
+.request-discussion-entry
+  min-width: 0
+  flex: 0 0 auto
+  display: flex
+  flex-direction: column
+  gap: 4px
+
+
+.request-discussion-date
+  align-self: center
+  margin: 0 0 7px
+  padding: 3px 8px
+  border: 1px solid #e2e8ec
+  border-radius: 999px
+  background: #f6f8fa
+  color: #5f6e7a
+  font-size: 10px
+  line-height: 1.2
+  text-align: center
+
+
+.request-message-group
+  display: flex
+  max-width: 100%
+  flex-direction: column
+  gap: 5px
+  align-self: flex-start
+
+  &.is-own
+    align-self: flex-end
+
+
+.request-message-meta
+  display: flex
+  align-items: center
+  gap: 5px
+  color: #5f6e7a
+  font-size: 10px
+  line-height: 1.2
+
+  strong
+    color: #16212b
+    font-size: 10px
+
+
+.request-discussion-avatar
+  width: 24px
+  height: 24px
+  flex-basis: 24px
+  font-size: 8px
+
+
+.request-message-bubble
+  max-width: min(100%, 300px)
+  margin: 0 0 0 29px
+  padding: 9px 12px
+  border-radius: 10px
+  color: #16212b
+  font-size: 12px
+  line-height: 1.4
+  overflow-wrap: anywhere
+
+
+.request-message-group.is-own .request-message-bubble
+  margin-right: 29px
+  margin-left: 0
+
+
+.request-message-client
+  border: 1px solid #e2e8ec
+  background: #f6f8fa
+
+
+.request-message-attorney
+  border: 1px solid #d5e8e9
+  background: #e3f1f2
+
+
+.request-discussion-composer
+  display: flex
+  flex: 0 0 auto
+  flex-wrap: wrap
+  align-items: center
+  gap: 8px
+  margin: 0 -12px
+  padding: 10px 12px
+  border-top: 1px solid #e2e8ec
+
+  .form-control
+    flex: 1 1 0
+    height: 34px
+    min-width: 0
+    font-size: 11px
+
+  .btn
+    height: 34px
+    padding: 0 14px
+    font-size: 11px
+
+
+.request-message-error
+  flex-basis: 100%
+  margin: 0
+  color: #b3261e
+  font-size: 11px
+
+
+.request-action-modal
+  border: 1px solid #e2e8ec
+  border-radius: 12px
+
+
+.request-details-page .modal-backdrop
+  --bs-backdrop-bg: #10242b
+  --bs-backdrop-opacity: 0.48
+
+
+.request-action-dialog
+  max-width: 580px
+
+
+.request-action-textarea
+  min-height: 150px
+  resize: vertical
+
+
+.request-action-help
+  border: 1px solid #e2e8ec
+  background: #f6f8fa
+  font-size: 12px
+  line-height: 1.45
+
+
+@media (max-width: 575.98px)
+  .request-details-card > .card-body
+    padding: 16px !important
+
+
+  .request-discussion-card
+    height: clamp(360px, calc(100vh - 210px), 560px)
+
+
+  .request-details-card > .request-discussion-body
+    padding: 14px 12px 0 !important
+
+
+  .request-message-bubble
+    max-width: 82%
+
+
+  .request-action-dialog
+    margin: 0.5rem
+
+
+@media (min-width: 992px)
+  .request-details-page .request-details-columns
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr)
+
+

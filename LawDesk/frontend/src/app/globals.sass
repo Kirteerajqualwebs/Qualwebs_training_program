@@ -1,0 +1,121 @@
+
+@use "../styles" as *
+
+
+
+body
+  margin: 0
+  background-color: $background-color
+  color: $text-color
+  font-family: var(--font-manrope), var(--font-devanagari), Arial, sans-serif
+  font-size: 14px
+  line-height: 1.5
+
+
+html
+  color-scheme: light
+
+
+*
+  box-sizing: border-box
+
+
+.btn
+  border-radius: $button-radius
+  font-family: var(--font-manrope), var(--font-devanagari), Arial, sans-serif
+  font-weight: 600
+
+
+.btn-primary
+  --bs-btn-color: #fff
+  --bs-btn-bg: #{$primary-color}
+  --bs-btn-border-color: #{$primary-color}
+  --bs-btn-hover-color: #fff
+  --bs-btn-hover-bg: #0b4d53
+  --bs-btn-hover-border-color: #0b4d53
+  --bs-btn-focus-shadow-rgb: 15, 92, 99
+  --bs-btn-active-color: #fff
+  --bs-btn-active-bg: #0b4d53
+  --bs-btn-active-border-color: #0b4d53
+  --bs-btn-disabled-color: #fff
+  --bs-btn-disabled-bg: #{$primary-color}
+  --bs-btn-disabled-border-color: #{$primary-color}
+
+
+.btn-outline-primary
+  --bs-btn-color: #{$primary-color}
+  --bs-btn-border-color: #{$primary-color}
+  --bs-btn-hover-color: #fff
+  --bs-btn-hover-bg: #{$primary-color}
+  --bs-btn-hover-border-color: #{$primary-color}
+  --bs-btn-focus-shadow-rgb: 15, 92, 99
+  --bs-btn-active-color: #fff
+  --bs-btn-active-bg: #{$primary-color}
+  --bs-btn-active-border-color: #{$primary-color}
+
+
+.btn-outline-secondary
+  --bs-btn-color: #{$text-color}
+  --bs-btn-border-color: #{$border-color}
+  --bs-btn-hover-color: #{$text-color}
+  --bs-btn-hover-bg: #{$table-background}
+  --bs-btn-hover-border-color: #{$border-color}
+  --bs-btn-active-color: #{$text-color}
+  --bs-btn-active-bg: #{$table-background}
+  --bs-btn-active-border-color: #{$border-color}
+
+
+.btn-success
+  --bs-btn-bg: #1b7a47
+  --bs-btn-border-color: #1b7a47
+  --bs-btn-hover-bg: #16663b
+  --bs-btn-hover-border-color: #16663b
+  --bs-btn-active-bg: #16663b
+  --bs-btn-active-border-color: #16663b
+
+
+.btn-outline-success
+  --bs-btn-color: #1b7a47
+  --bs-btn-border-color: #1b7a47
+  --bs-btn-hover-bg: #1b7a47
+  --bs-btn-hover-border-color: #1b7a47
+  --bs-btn-active-bg: #16663b
+  --bs-btn-active-border-color: #16663b
+
+
+.btn-outline-danger
+  --bs-btn-color: #b3261e
+  --bs-btn-border-color: #b3261e
+  --bs-btn-hover-bg: #b3261e
+  --bs-btn-hover-border-color: #b3261e
+  --bs-btn-active-bg: #8f1e18
+  --bs-btn-active-border-color: #8f1e18
+
+
+.btn-link
+  color: $primary-color
+
+
+.form-control,
+.form-select
+  border-color: #d5dee4
+  border-radius: $button-radius
+  color: $text-color
+  font-family: var(--font-manrope), var(--font-devanagari), Arial, sans-serif
+
+  &:focus
+    border-color: $primary-color
+    box-shadow: 0 0 0 0.18rem rgba($primary-color, 0.12)
+
+
+.card
+  border-color: $border-color
+  border-radius: $card-radius
+  box-shadow: none
+
+
+.app-header h1,
+.login-brand-content h1,
+.login-form-content h2,
+.request-details-title
+  font-family: var(--font-fraunces), var(--font-devanagari), Georgia, "Times New Roman", serif

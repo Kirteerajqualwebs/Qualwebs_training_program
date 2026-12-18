@@ -1,0 +1,59 @@
+.requests-table
+  min-width: 900px
+  font-family: var(--font-manrope), sans-serif
+  color: #16212b
+
+  thead
+    background: #f6f8fa
+
+    th
+      padding: 10px 20px
+      background: #f6f8fa
+      border-bottom: 1px solid #e2e8ec
+      color: #5f6e7a
+      font-size: 12px
+      font-weight: 700
+      text-transform: uppercase
+      letter-spacing: 0.05em
+      white-space: nowrap
+
+
+
+  tbody
+    td
+      padding: 12px 20px
+      border-bottom: 1px solid #e2e8ec
+      font-size: 13px
+      vertical-align: middle
+
+
+    tr:nth-child(even) td
+      background: #f6f8fa
+
+
+    tr:last-child td
+      border-bottom: none
+
+    tr:hover td
+      background: #f0f5f6
+
+
+
+  .request-title
+    font-weight: 600
+    color: #16212b
+
+
+  .request-id
+    margin-top: 3px
+    color: #5f6e7a
+    font-size: 12px
+
+.position-relative
+    cursor: pointer
+
+@media (max-width: 768px)
+  .requests-table
+    min-width: 900px
+
+

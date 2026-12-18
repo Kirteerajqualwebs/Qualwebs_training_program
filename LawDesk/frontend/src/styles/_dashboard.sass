@@ -1,0 +1,147 @@
+@use "variables" as *
+
+
+.dashboard-page
+  max-width: 1440px
+  margin: 0 auto
+  padding: 24px 28px 40px
+
+
+.dashboard-welcome
+  h2
+    color: $text-color
+    font-size: 20px
+    font-weight: 700
+
+  p
+    color: $muted-color !important
+    font-size: 14px
+
+
+.stat-card
+  border-color: $border-color
+  border-radius: $card-radius
+
+  .stat-card-label
+    color: $muted-color
+    font-size: 13px
+
+  .stat-card-value
+    color: $text-color
+    font-size: 30px
+    line-height: 1.2
+
+  .stat-card-description
+    color: $muted-color
+    font-size: 12px
+
+
+.status-overview
+  border-color: $border-color
+  border-radius: $card-radius
+
+  h5
+    color: $text-color
+    font-size: 15px
+    font-weight: 700
+
+
+.status-overview-row
+  margin-bottom: 16px
+
+  &:last-child
+    margin-bottom: 0
+
+  strong
+    color: $text-color
+    font-size: 13px
+
+
+.status-overview-track
+  height: 6px
+  overflow: hidden
+  border-radius: 99px
+  background-color: $table-background
+
+
+.status-overview-fill
+  display: block
+  height: 100%
+  border-radius: inherit
+
+  &.status-in-review
+    background-color: #9a5b00
+
+  &.status-action-required
+    background-color: #7a3fb0
+
+  &.status-completed
+    background-color: #1b7a47
+
+  &.status-voided
+    background-color: #b3261e
+
+
+@media (max-width: 767.98px)
+  .dashboard-page
+    padding: 20px 16px 32px
+
+
+.recent-requests
+  border: 1px solid #e2e8ec
+  border-radius: 12px
+  overflow: hidden
+
+  .recent-requests-header
+    padding: 14px 20px
+    border-bottom: 1px solid #e2e8ec
+
+    h3
+      font-size: 15px
+      font-weight: 700
+
+
+
+  .recent-requests-table
+    font-family: var(--font-manrope), sans-serif
+
+    thead th
+      padding: 10px 20px
+      background-color: #f6f8fa
+      color: #5f6e7a
+      font-size: 12px
+      font-weight: 700
+      text-transform: uppercase
+      letter-spacing: 0.05em
+      border-bottom: 1px solid #e2e8ec
+
+
+    tbody td
+      padding: 12px 20px
+      font-size: 14px
+      border-bottom: 1px solid #e2e8ec
+
+
+    tbody tr:last-child td
+      border-bottom: 0
+
+    tbody tr:nth-child(even) td
+      background-color: #f6f8fa
+
+
+    .request-title
+      font-weight: 600
+      color: #16212b
+
+
+    .request-meta
+      font-size: 12px
+      color: #5f6e7a
+
+
+    .submitted-date
+      white-space: nowrap
+
+
+
+
